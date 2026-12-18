@@ -1,0 +1,14 @@
+# Versi yang dipakai saat notebook dijalankan (CPU, Python 3.13)
+torch==2.16.0
+transformers==5.27.1
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+sentencepiece
+sacremoses
+# Bab 3
+sentence-transformers==6.3.0
+regex
+tensorflow-cpu==2.22.0   # opsional, hanya untuk Listing 3.2 (sudah ada di Colab)
+# Bab 4
+pydantic==2.14.4
