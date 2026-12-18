@@ -28,6 +28,7 @@ transformers-in-action/
 ├── 08.Training_and_Evaluating_Large_Language_Models.ipynb
 ├── 09.Optimizing_and_Scaling_Large_Language_Models.ipynb
 ├── 10.Ethical_and_Responsible_Large_Language_Models.ipynb
+├── assets/           # gambar sampul buku untuk README
 ├── figures/          # gambar hasil eksperimen, dipisah per bab (ch01 ... ch10)
 ├── requirements.txt  # versi library yang dipakai saat notebook dijalankan
 └── README.md
