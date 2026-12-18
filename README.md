@@ -6,7 +6,7 @@
 
 **Nama:** Mohammad Fauzi Hadiwijaya
 **NIM:** 101032300044
-**Mata kuliah:** Deep Learning, Tugas 2
+**Mata kuliah:** Deep Learning
 
 Repositori ini berisi reproduksi kode dan pembahasan teori dari buku:
 
