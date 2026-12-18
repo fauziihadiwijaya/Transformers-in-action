@@ -1,0 +1,8 @@
+# Versi yang dipakai saat notebook dijalankan (CPU, Python 3.13)
+torch==2.16.0
+transformers==5.27.1
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+sentencepiece
+sacremoses
