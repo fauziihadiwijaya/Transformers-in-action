@@ -1,5 +1,9 @@
 # Transformers in Action: Reproduksi Kode dan Teori
 
+<p align="center">
+  <img src="assets/cover.jpg" alt="Sampul buku Transformers in Action karya Nicole Koenigstein" width="260">
+</p>
+
 **Nama:** Mohammad Fauzi Hadiwijaya
 **NIM:** 101032300044
 **Mata kuliah:** Deep Learning, Tugas 2
